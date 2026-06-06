@@ -1,0 +1,8 @@
+{
+  "name": "DisasterGuard AI",
+  "description": "An AI-powered natural disaster safety portal featuring emergency guidance, real-time image risk analysis, severity scoring, adaptive family tracking, predictive analytics, and instant SOS beacons.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
